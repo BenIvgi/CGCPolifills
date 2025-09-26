@@ -1,4 +1,4 @@
-const SCOREBOARD_URL = "https://matches.islands.co.il/competitions/1/scoreboard";
+const SCOREBOARD_URL = window.location.href;
 const CHARTJS_CDN = "https://cdn.jsdelivr.net/npm/chart.js";
 const CHARTJS_DATALABELS = "https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels";
 
@@ -304,3 +304,4 @@ buildLayout();
 loadAndRenderDashboard();
 initDarkMode();
 setInterval(loadAndRenderDashboard,POLL_INTERVAL_MS);
+
